@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta-name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialWeb - Inicio</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header class="header-bar">
+    <div class="header-container">
+
+        <div class="logo">SocialWeb</div>
+
+        <button class="hamburger-btn" id="hamburger">☰</button>
+
+        <nav class="nav" id="nav-menu">
+
+            <a href="index.html" class="nav-link">Inicio</a>
+
+            <!-- Solo escritorio -->
+            <div class="dropdown desktop-only">
+                <button class="dropbtn">Secciones ▾</button>
+                <div class="dropdown-content">
+                    <a href="social_media.html">Multimedia</a>
+                    <a href="social_comentario.html">Comentarios</a>
+                    <a href="social_noticias.html">Noticias</a>
+                </div>
+            </div>
+
+            <!-- Solo móvil -->
+            <a href="social_media.html" class="nav-link mobile-only">Multimedia</a>
+            <a href="social_comentario.html" class="nav-link mobile-only">Comentarios</a>
+            <a href="social_noticias.html" class="nav-link mobile-only">Noticias</a>
+
+        </nav>
+
+    </div>
+</header>
+
+
+<main class="main-content">
+    <h1 class="section-title">Bienvenido a tu Red Social</h1>
+    <p class="section-subtitle">Explora multimedia, comentarios y noticias.</p>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>Multimedia</h3>
+            <p>Videos, imágenes y audios.</p>
+            <a href="social_media.html" class="btn-card">Ir a multimedia</a>
+        </div>
+
+        <div class="card">
+            <h3>Comentarios</h3>
+            <p>Comenta y dale like a otros.</p>
+            <a href="social_comentario.html" class="btn-card">Ir a comentarios</a>
+        </div>
+
+        <div class="card">
+            <h3>Noticias</h3>
+            <p>Enterate de las novedades.</p>
+            <a href="social_noticias.html" class="btn-card">Ir a noticias</a>
+        </div>
+
+    </div>
+</main>
+
+<footer class="footer">
+   © 2025 SocialWeb
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

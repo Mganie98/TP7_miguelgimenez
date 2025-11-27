@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta-name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header class="header-bar">
+    <div class="header-container">
+
+        <div class="logo">SocialWeb</div>
+
+        <button class="hamburger-btn" id="hamburger">☰</button>
+
+        <nav class="nav" id="nav-menu">
+
+            <a href="index.html" class="nav-link">Inicio</a>
+
+            <!-- Solo escritorio -->
+            <div class="dropdown desktop-only">
+                <button class="dropbtn">Secciones ▾</button>
+                <div class="dropdown-content">
+                    <a href="social_media.html">Multimedia</a>
+                    <a href="social_comentario.html">Comentarios</a>
+                    <a href="social_noticias.html">Noticias</a>
+                </div>
+            </div>
+
+            <!-- Solo móvil -->
+            <a href="social_media.html" class="nav-link mobile-only">Multimedia</a>
+            <a href="social_comentario.html" class="nav-link mobile-only">Comentarios</a>
+            <a href="social_noticias.html" class="nav-link mobile-only">Noticias</a>
+
+        </nav>
+
+    </div>
+</header>
+
+
+<main class="main-content">
+    <h1 class="section-title">Contenido Multimedia</h1>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>Video</h3>
+            <video controls class="media-full">
+                <source src="auto que asusta.mp4">
+            </video>
+            <button class="like-btn">
+                👍 <span class="like-text">Like</span> <span class="like-count">0</span>
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>Imagen</h3>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmb3MJCVP5mJtJe3cSdDlfRH0kA49yVJJl4Q&s" class="media-full">
+            <button class="like-btn">
+                👍 <span class="like-text">Like</span> <span class="like-count">0</span>
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>Audio</h3>
+            <audio controls class="media-full">
+                <source src="PSY - GANGNAM STYLE(강남스타일) MV.mp3">
+            </audio>
+            <button class="like-btn">
+                👍 <span class="like-text">Like</span> <span class="like-count">0</span>
+            </button>
+        </div>
+
+    </div>
+</main>
+
+<footer class="footer">© 2025 SocialWeb</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

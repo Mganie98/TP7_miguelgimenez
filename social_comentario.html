@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta-name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comentarios</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header class="header-bar">
+    <div class="header-container">
+
+        <div class="logo">SocialWeb</div>
+
+        <button class="hamburger-btn" id="hamburger">☰</button>
+
+        <nav class="nav" id="nav-menu">
+
+            <a href="index.html" class="nav-link">Inicio</a>
+
+            <!-- Solo escritorio -->
+            <div class="dropdown desktop-only">
+                <button class="dropbtn">Secciones ▾</button>
+                <div class="dropdown-content">
+                    <a href="social_media.html">Multimedia</a>
+                    <a href="social_comentario.html">Comentarios</a>
+                    <a href="social_noticias.html">Noticias</a>
+                </div>
+            </div>
+
+            <!-- Solo móvil -->
+            <a href="social_media.html" class="nav-link mobile-only">Multimedia</a>
+            <a href="social_comentario.html" class="nav-link mobile-only">Comentarios</a>
+            <a href="social_noticias.html" class="nav-link mobile-only">Noticias</a>
+
+        </nav>
+
+    </div>
+</header>
+
+
+<main class="main-content">
+    <h1 class="section-title">Comentarios</h1>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>Comentario 1</h3>
+            <p>Me encanta aprender programación web.</p>
+            <button class="like-btn">👍 <span class="like-text">Like</span> <span class="like-count">0</span></button>
+        </div>
+
+        <div class="card">
+            <h3>Comentario 2</h3>
+            <p>El diseño responsivo es fundamental hoy.</p>
+            <button class="like-btn">👍 <span class="like-text">Like</span> <span class="like-count">0</span></button>
+        </div>
+
+        <div class="card">
+            <h3>Comentario 3</h3>
+            <p>GitHub hace la vida más fácil.</p>
+            <button class="like-btn">👍 <span class="like-text">Like</span> <span class="like-count">0</span></button>
+        </div>
+
+    </div>
+</main>
+
+<footer class="footer">© 2025 SocialWeb</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

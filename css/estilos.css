@@ -1,0 +1,385 @@
+/* =======================
+   RESET
+======================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    background: #0d1117;
+    color: #c9d1d9;
+}
+
+
+
+/* =======================
+   HEADER
+======================= */
+
+.header-bar {
+    background: #161b22;
+    padding: 12px 0;
+    border-bottom: 1px solid #30363d;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+.header-container {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 15px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #58a6ff;
+}
+
+
+
+/* =======================
+   BOTÓN HAMBURGUESA
+======================= */
+
+.hamburger-btn {
+    display: none;
+    font-size: 32px;
+    background: none;
+    border: none;
+    color: #c9d1d9;
+    cursor: pointer;
+    transition: transform .2s ease;
+}
+
+.hamburger-btn:hover {
+    transform: scale(1.1);
+}
+
+
+
+/* =======================
+   NAV
+======================= */
+
+.nav {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.nav-link {
+    color: #c9d1d9;
+    text-decoration: none;
+    font-size: 16px;
+    transition: .2s;
+}
+
+.nav-link:hover {
+    color: #58a6ff;
+    transform: translateY(-2px);
+}
+
+
+
+/* =======================
+   DROPDOWN (ESCRITORIO)
+======================= */
+
+.dropdown {
+    position: relative;
+}
+
+.dropbtn {
+    background: transparent;
+    border: none;
+    color: #c9d1d9;
+    font-size: 16px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.dropbtn:hover {
+    color: #58a6ff;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background: #161b22;
+    border: 1px solid #30363d;
+    margin-top: 10px;
+    border-radius: 8px;
+    overflow: hidden;
+    min-width: 180px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    animation: fadeIn .25s ease;
+}
+
+.dropdown-content a {
+    color: #c9d1d9;
+    padding: 12px;
+    display: block;
+    text-decoration: none;
+    border-bottom: 1px solid #30363d;
+}
+
+.dropdown-content a:last-child {
+    border-bottom: none;
+}
+
+.dropdown-content a:hover {
+    background: #21262d;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+
+/* =======================
+   VISIBILIDAD
+======================= */
+
+.desktop-only {
+    display: flex;
+}
+
+.mobile-only {
+    display: none;
+}
+
+
+
+/* =======================
+   MÓVIL
+======================= */
+/* =======================
+   MODO MÓVIL (<768px)
+======================= */
+@media (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    /* Botón hamburguesa visible */
+    .hamburger-btn {
+        display: block;
+        margin-left: auto;
+    }
+
+    /* NAV: oculto al inicio */
+    .nav {
+        display: none;
+        flex-direction: column;
+        background: #161b22;
+        border-bottom: 1px solid #30363d;
+        width: 100%;
+        padding: 15px 0;
+        gap: 8px;
+        position: absolute;
+        top: 58px; /* Alineado a la barra */
+        left: 0;
+        z-index: 1000;
+        border-radius: 0 0 10px 10px;
+        animation: slideDown .25s ease;
+    }
+
+    .nav.show {
+        display: flex;
+    }
+
+    /* Escritorio off */
+    .desktop-only {
+        display: none !important;
+    }
+
+    /* Mostrar los links exclusivos para móvil */
+    .mobile-only {
+        display: block !important;
+    }
+
+    .nav-link {
+        font-size: 18px;
+        padding: 8px 0;
+        color: #c9d1d9;
+        text-align: center;
+        width: 100%;
+        margin: 0;
+    }
+
+    /* Cards en columna */
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    /* Multimedia ajustada */
+    .media-full {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+
+}
+
+
+
+/* =======================
+   ANIMACIONES
+======================= */
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+/* =======================
+   CONTENIDO
+======================= */
+
+.main-content {
+    max-width: 1100px;
+    margin: 40px auto;
+    text-align: center;
+    padding: 0 15px;
+}
+
+.section-title {
+    font-size: 30px;
+    color: #58a6ff;
+    margin-bottom: 12px;
+}
+
+.section-subtitle {
+    color: #8b949e;
+    margin-bottom: 25px;
+}
+
+
+
+/* =======================
+   CARDS
+======================= */
+
+.card-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #161b22;
+    width: 320px;
+    border: 1px solid #30363d;
+    padding: 22px;
+    text-align: left;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+    transition: .25s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(0,0,0,0.5);
+}
+
+.card h3 {
+    color: #58a6ff;
+}
+
+
+
+/* =======================
+   BOTÓN CARD
+======================= */
+
+.btn-card {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 16px;
+    background: #58a6ff;
+    color: #0d1117;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .2s;
+}
+
+.btn-card:hover {
+    background: #1f6feb;
+    transform: translateY(-2px);
+}
+
+
+
+/* =======================
+   MULTIMEDIA
+======================= */
+
+.media-full {
+    width: 100%;
+    border-radius: 10px;
+    margin: 12px 0;
+}
+
+
+
+/* =======================
+   LIKE BUTTON
+======================= */
+
+.like-btn {
+    background: #21262d;
+    border: 1px solid #30363d;
+    color: #c9d1d9;
+    padding: 6px 12px;
+    border-radius: 999px;
+    display: inline-flex;
+    gap: 6px;
+    cursor: pointer;
+    transition: .15s ease-out;
+}
+
+.like-btn:hover {
+    background: #30363d;
+}
+
+.like-btn.liked {
+    background: #9d174d !important;
+    color: white;
+}
+
+
+
+/* =======================
+   FOOTER
+======================= */
+
+.footer {
+    background: #161b22;
+    padding: 15px;
+    border-top: 1px solid #30363d;
+    text-align: center;
+    color: #8b949e;
+    margin-top: 50px;
+}
